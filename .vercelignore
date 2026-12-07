@@ -1,0 +1,8 @@
+Commiss/
+reference/
+.env*
+node_modules/
+.git/
+*.mp4
+*.dng
+*.psd

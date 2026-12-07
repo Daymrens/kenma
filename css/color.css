@@ -1,0 +1,38 @@
+/* ==========================================================================
+   FULL-COLOR VERSION
+   Loaded only by index-color.html. Everything else is shared with the
+   monochrome version through css/style.css.
+   ========================================================================== */
+
+/* Show the portfolio artwork in its original colors. */
+.color-version .work-item img {
+  filter: none;
+}
+.color-version .work-item:hover img {
+  filter: saturate(1.08) contrast(1.04);
+}
+.color-version .work-item {
+  background: #fff;
+}
+
+/* Let the artwork carry the color while the rest of the layout stays
+   deliberately restrained — red accents remain the only UI color. */
+.color-version .hero-frame {
+  filter: contrast(1.08);
+}
+
+/* Small decorative images stay monochrome so they don't fight the gallery. */
+.color-version .about-portrait img {
+  filter: contrast(1.04);
+}
+.color-version .footer-portrait img,
+.color-version .testi-client img,
+.color-version .mono-banner img {
+  filter: grayscale(1) contrast(1.05);
+}
+
+/* Version switcher is highlighted on the color page. */
+.color-version .version-link {
+  color: #fff;
+  border-color: var(--red);
+}
